@@ -1,0 +1,26 @@
+# Entornos virtuales (todas las variantes posibles)
+login_facial_env/
+Login_facial_env/
+env/
+venv/
+ENV/
+Scripts/
+Lib/
+Include/
+share/
+
+# Archivos de Python y caché
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.whl
+
+# Datos del rostro (Privacidad)
+rostros/
+*.npy
+
+# VS Code y carpetas de sistema
+.vscode/
+.idea/
+.DS_Store
